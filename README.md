@@ -1,4 +1,4 @@
-# The Launch Directory Network
+# The Launch Directory
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,165 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-The Launch Directory Network is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://thelaunchdirectory.com/
+The Launch Directory (listed in the MCP registry as The Launch Directory Network) is a weekly startup launch directory operated by Zinn Digital Ltd, registered in England & Wales. Founders file a product launch and receive a permanent, dated listing page that search engines and AI assistants can cite, alongside weekly editions, leaderboards, founder stories, reviews and a ranked list of other launch directories. Developers can search launches, read leaderboards, submit and edit listings through a REST API and a remote MCP server that share one set of rules, authenticated with OAuth 2.1 or personal API keys.
+
+**Areas:** Company · Startups · Product Launches · Directories · Marketing · MCP · AI Assistants
+
+## The Launch Directory on APIs.io
+
+Everything profiled for The Launch Directory is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/thelaunchdirectory-com/](https://apis.io/providers/thelaunchdirectory-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (14)
+
+- [The Launch Directory Account API](https://apis.io/apis/thelaunchdirectory-com/thelaunchdirectory-com-account-api/) — Your account (needs sign-in)
+- [The Launch Directory Badges API](https://apis.io/apis/thelaunchdirectory-com/thelaunchdirectory-com-badges-api/) — Embeddable badges and awards
+- [The Launch Directory Categories API](https://apis.io/apis/thelaunchdirectory-com/thelaunchdirectory-com-categories-api/) — Categories and subcategories
+- [The Launch Directory Claims API](https://apis.io/apis/thelaunchdirectory-com/thelaunchdirectory-com-claims-api/) — Claim and verify an existing listing (needs sign-in)
+- [The Launch Directory Content API](https://apis.io/apis/thelaunchdirectory-com/thelaunchdirectory-com-content-api/) — Blog posts and guides
+- [The Launch Directory Launches API](https://apis.io/apis/thelaunchdirectory-com/thelaunchdirectory-com-launches-api/) — The launch calendar
+- [The Launch Directory Leaderboards API](https://apis.io/apis/thelaunchdirectory-com/thelaunchdirectory-com-leaderboards-api/) — Community votes, the paid billboard and Domain Rating boards (separate systems)
+- [The Launch Directory Listings API](https://apis.io/apis/thelaunchdirectory-com/thelaunchdirectory-com-listings-api/) — Search and read live listings
+- [The Launch Directory My listings API](https://apis.io/apis/thelaunchdirectory-com/thelaunchdirectory-com-my-listings-api/) — Edit your live listings (needs sign-in)
+- [The Launch Directory Network API](https://apis.io/apis/thelaunchdirectory-com/thelaunchdirectory-com-network-api/) — The whole Launch Directory network at once: its sites, one search over all of them, launch plans
+- [The Launch Directory Orders API](https://apis.io/apis/thelaunchdirectory-com/thelaunchdirectory-com-orders-api/) — Prices, VAT preview and secure checkout links (needs sign-in to build an order)
+- [The Launch Directory People API](https://apis.io/apis/thelaunchdirectory-com/thelaunchdirectory-com-people-api/) — Founders and their stories
+- [The Launch Directory Site API](https://apis.io/apis/thelaunchdirectory-com/thelaunchdirectory-com-site-api/) — Who this site is and what it offers
+- [The Launch Directory Submit API](https://apis.io/apis/thelaunchdirectory-com/thelaunchdirectory-com-submit-api/) — Submit a product by URL and edit the AI draft (needs sign-in)
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [The Launch Directory Agentic Access](https://apis.io/agentic-access/thelaunchdirectory-com/thelaunchdirectory-com-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Thelaunchdirectory Com Context](https://apis.io/jsonld/thelaunchdirectory-com/thelaunchdirectory-com-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [The Launch Directory Openapi Overlay](https://apis.io/overlays/thelaunchdirectory-com/thelaunchdirectory-com-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [The Launch Directory API Rules](https://apis.io/rules/thelaunchdirectory-com/thelaunchdirectory-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [The Launch Directory Authentication](https://apis.io/security/thelaunchdirectory-com/thelaunchdirectory-com-authentication/)
+- [The Launch Directory Domain Security](https://apis.io/security/thelaunchdirectory-com/thelaunchdirectory-com-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [The Launch Directory Scopes](https://apis.io/scopes/thelaunchdirectory-com/thelaunchdirectory-com-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [The Launch Directory Plans Pricing](https://apis.io/plans/thelaunchdirectory-com/thelaunchdirectory-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [The Launch Directory Rate Limits](https://apis.io/rate-limits/thelaunchdirectory-com/thelaunchdirectory-com-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://thelaunchdirectory.com/)
+- [Documentation](https://thelaunchdirectory.com/developers)
+- [Getting started](https://thelaunchdirectory.com/developers/quickstart)
+- [API reference](https://thelaunchdirectory.com/developers/reference)
+- [Pricing](https://thelaunchdirectory.com/pricing)
+- [Sign up](https://thelaunchdirectory.com/signup)
+- [Support](https://thelaunchdirectory.com/help)
+- [Changelog](https://thelaunchdirectory.com/developers/changelog)
+- [Blog](https://thelaunchdirectory.com/blog)
+- [Terms of service](https://thelaunchdirectory.com/terms)
+- [Privacy policy](https://thelaunchdirectory.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 64.5** — strong · rubric 0.45.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 58.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 47.1 |
+| Developer ergonomics | 69.1 |
+| Access clarity | 59.1 |
+
+**Agent readiness 59.4** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+
+**Regulatory alignment 28.0** — AI & Biometrics
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/thelaunchdirectory-com/](https://apis.io/providers/thelaunchdirectory-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for The Launch Directory: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/thelaunchdirectory-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
